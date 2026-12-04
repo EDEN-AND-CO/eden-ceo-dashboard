@@ -1,9 +1,19 @@
 // EDEN & CO. CEO Flight Deck — Klaviyo Cache
-// Generated: 2026-12-03T10:44:28Z
+// Generated: 2026-12-04T17:29:20Z
 // Source: Klaviyo REST API v2024-10-15
 window.EDEN = window.EDEN || {};
 window.EDEN._klaviyoData = {
   "flows": [
+    {
+      "id": "Xp8Gvc",
+      "name": "Smile Points - One Time Blaster",
+      "status": "live"
+    },
+    {
+      "id": "VEnPgQ",
+      "name": "Loyalty: Smile Points Reminder To Use (Blast One Time)",
+      "status": "live"
+    },
     {
       "id": "SpQfvS",
       "name": "Nurture: Winback - Lapsed Buyers",
@@ -81,11 +91,11 @@ window.EDEN._klaviyoData = {
     }
   ],
   "campaigns": [],
-  "_built": "2026-12-03T10:44:28Z",
+  "_built": "2026-12-04T17:29:20Z",
   "metrics_30d": {
     "opens": 0,
     "clicks": 0,
     "revenue": 0.0,
-    "period": "2026-11-03 to 2026-12-03"
+    "period": "2026-11-04 to 2026-12-04"
   }
 };
