@@ -1,5 +1,5 @@
 // EDEN & CO. CEO Flight Deck — Klaviyo Cache
-// Generated: 2026-12-13T00:40:01Z
+// Generated: 2026-12-14T00:13:21Z
 // Source: Klaviyo REST API v2024-10-15
 window.EDEN = window.EDEN || {};
 window.EDEN._klaviyoData = {
@@ -91,11 +91,11 @@ window.EDEN._klaviyoData = {
     }
   ],
   "campaigns": [],
-  "_built": "2026-12-13T00:40:01Z",
+  "_built": "2026-12-14T00:13:21Z",
   "metrics_30d": {
     "opens": 0,
     "clicks": 0,
     "revenue": 0.0,
-    "period": "2026-11-13 to 2026-12-13"
+    "period": "2026-11-14 to 2026-12-14"
   }
 };
