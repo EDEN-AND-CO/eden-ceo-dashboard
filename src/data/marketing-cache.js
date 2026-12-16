@@ -1,116 +1,116 @@
 // EDEN & CO. Marketing Intelligence Cache
-// Built: 2026-12-16 03:58 UTC
+// Built: 2026-12-16 19:11 UTC
 // Run: python3 scripts/build-marketing-cache.py
 
 window.EDEN = window.EDEN || {};
 window.EDEN._marketingData = {
   "gift_designer": {
-    "total": 3140,
+    "total": 3166,
     "fetched": 1000,
     "who": {
-      "A family member or friend *(One Gift)*": 743,
-      "A client or colleague *(Corporate Gift)*": 91,
-      "Several family members or friends *(Many Gifts)*": 89,
-      "Someone else": 36,
+      "A family member or friend *(One Gift)*": 742,
+      "Several family members or friends *(Many Gifts)*": 92,
+      "A client or colleague *(Corporate Gift)*": 87,
+      "Someone else": 38,
       "A team or group *(One or Many)*": 25,
       "Myself (we love this!)": 16
     },
     "feel": {
-      "Loved and appreciated": 544,
-      "Surprised and delighted": 373,
+      "Loved and appreciated": 545,
+      "Surprised and delighted": 370,
       "Calm and relaxed": 43,
-      "Inspired or empowered": 25
+      "Inspired or empowered": 26
     },
     "concern": {
-      "Worrying about allergies or dietary needs": 635,
-      "Not wanting it to feel generic": 306,
-      "It won't look as good as it does in the picture": 248,
-      "It will taste rubbish": 203,
-      "I care deeply, but worry the gift won\u2019t show it.": 181,
+      "Worrying about allergies or dietary needs": 637,
+      "Not wanting it to feel generic": 299,
+      "It won't look as good as it does in the picture": 245,
+      "It will taste rubbish": 208,
+      "I care deeply, but worry the gift won\u2019t show it.": 178,
       "Feeling overwhelmed with options": 78
     },
     "matters": {},
     "product": {
-      "Food & Drink Collection (Top Seller)": 308,
-      "Letterbox Collection (The perfect gesture)": 223,
-      "Sharing Hampers (For Special Occasions)": 115,
-      "Chocolate Collection (Pure Indulgence)": 110,
-      "Wicker Hampers (For Milestone Moments)": 109,
-      "Pamper Hampers (For \"Me Time\")": 80,
-      "Experiences (For Memory Makers)": 28,
+      "Food & Drink Collection (Top Seller)": 300,
+      "Letterbox Collection (The perfect gesture)": 221,
+      "Sharing Hampers (For Special Occasions)": 119,
+      "Chocolate Collection (Pure Indulgence)": 114,
+      "Wicker Hampers (For Milestone Moments)": 107,
+      "Pamper Hampers (For \"Me Time\")": 81,
+      "Experiences (For Memory Makers)": 31,
       "Alcohol Gift Sets (For Raising a Toast)": 27
     },
     "occasion": {
-      "Merry Christmas": 436,
-      "Happy Birthday": 164,
-      "With Love": 66,
-      "Thank You": 65,
-      "Generic Card": 39,
-      "Just For You": 37,
-      "Celebration": 27,
+      "Merry Christmas": 458,
+      "Happy Birthday": 160,
+      "Thank You": 66,
+      "With Love": 64,
+      "Generic Card": 37,
+      "Just For You": 36,
+      "Celebration": 26,
       "New Baby / Parents": 12,
       "For Mum": 8,
       "For Dad": 2
     },
     "dietary": {
-      "Gluten Free": 430,
-      "Vegan": 318,
-      "Dairy Free": 247,
-      "None": 163,
-      "Vegetarian": 102,
+      "Gluten Free": 427,
+      "Vegan": 317,
+      "Dairy Free": 244,
+      "None": 165,
+      "Vegetarian": 100,
       "Plant Based": 61,
       "Halal": 26
     },
     "months": {
-      "2026-08": 108,
+      "2026-08": 82,
       "2026-09": 187,
       "2026-10": 150,
       "2026-11": 248,
-      "2026-12": 307
+      "2026-12": 333
     }
   },
   "virgin": {
-    "total": 2379,
+    "total": 2387,
     "fetched": 1000,
     "product": {
-      "P07274": 207,
-      "P04313": 126,
+      "P07274": 205,
+      "P04313": 125,
       "P04314": 98,
       "P04315": 63,
       "P04316": 61,
-      "P04649": 55,
+      "P04649": 56,
       "P10530": 53,
       "P04652": 40,
       "P07273": 35,
       "P04317": 31,
       "P04653": 23,
       "P06058": 19,
+      "P20449": 16,
       "P06059": 14,
-      "P20449": 11,
       "P20451": 11,
-      "P20453": 2
+      "P20453": 3
     },
     "card": {
       "No Personalisation": 165,
-      "Merry Christmas": 119,
+      "Merry Christmas": 121,
+      "With Love": 64,
       "Just For You": 64,
-      "With Love": 63,
-      "Let's Celebrate": 58,
+      "Let's Celebrate": 59,
       "Happy Birthday": 41,
       "Mum, Just For You": 20,
-      "Thank You": 16,
-      "Dad, Just For You": 5
+      "Thank You": 17,
+      "Dad, Just For You": 6
     },
     "upsell": {},
     "dietary": {
-      "None": 689,
-      "Vegetarian": 39,
+      "None": 694,
+      "Vegetarian": 38,
       "Gluten Free": 25,
       "Vegan": 16,
       "Dairy Free": 8
     },
     "months": {
-      "2025-01": 16,
+      "2025-01": 8,
       "2025-02": 32,
       "2025-03": 36,
       "2025-04": 21,
@@ -133,7 +133,7 @@ window.EDEN._marketingData = {
       "2026-09": 24,
       "2026-10": 35,
       "2026-11": 88,
-      "2026-12": 48
+      "2026-12": 56
     }
   },
   "corporate": {
@@ -167,32 +167,32 @@ window.EDEN._marketingData = {
     }
   },
   "google_reviews": {
-    "total": 1930,
+    "total": 1964,
     "fetched": 1000,
     "quality": {
       "avg": 4.84,
       "total": 1000,
       "five": 874,
-      "four": 104,
-      "three": 14,
+      "four": 105,
+      "three": 13,
       "two": 3,
       "one": 5,
-      "pct_positive": 97.8
+      "pct_positive": 97.9
     },
     "impression": {
       "avg": 4.75,
       "total": 1000,
       "five": 808,
-      "four": 156,
-      "three": 22,
+      "four": 157,
+      "three": 21,
       "two": 8,
       "one": 6,
-      "pct_positive": 96.4
+      "pct_positive": 96.5
     },
     "dietary": {},
     "missed_foods": [],
     "months": {
-      "2026-03": 78,
+      "2026-03": 44,
       "2026-04": 120,
       "2026-05": 49,
       "2026-06": 92,
@@ -201,7 +201,7 @@ window.EDEN._marketingData = {
       "2026-09": 71,
       "2026-10": 83,
       "2026-11": 103,
-      "2026-12": 271
+      "2026-12": 305
     }
   },
   "gbp_reviews": {
@@ -494,6 +494,6 @@ window.EDEN._marketingData = {
       ]
     }
   },
-  "_built": "2026-12-16 03:58 UTC",
+  "_built": "2026-12-16 19:11 UTC",
   "_version": "1.0"
 };
