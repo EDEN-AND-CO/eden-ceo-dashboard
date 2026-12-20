@@ -1,10 +1,10 @@
 // EDEN & CO. CEO Flight Deck — BoM Cache
-// Generated: 2026-12-19T14:45:27Z
+// Generated: 2026-12-20T14:54:54Z
 // Do not edit manually. Run: python3 scripts/build-bom-cache.py
 
 window.EDEN = window.EDEN || {};
 window.EDEN.bomData = {
-  "generated": "2026-12-19T14:45:27Z",
+  "generated": "2026-12-20T14:54:54Z",
   "hampers": [
     "LETTERBOX",
     "COCOA",
