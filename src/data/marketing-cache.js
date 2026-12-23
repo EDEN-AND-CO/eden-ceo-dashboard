@@ -1,98 +1,98 @@
 // EDEN & CO. Marketing Intelligence Cache
-// Built: 2026-12-22 16:15 UTC
+// Built: 2026-12-23 16:02 UTC
 // Run: python3 scripts/build-marketing-cache.py
 
 window.EDEN = window.EDEN || {};
 window.EDEN._marketingData = {
   "gift_designer": {
-    "total": 3304,
+    "total": 3334,
     "fetched": 1000,
     "who": {
-      "A family member or friend *(One Gift)*": 713,
-      "Several family members or friends *(Many Gifts)*": 122,
-      "A client or colleague *(Corporate Gift)*": 82,
+      "A family member or friend *(One Gift)*": 714,
+      "Several family members or friends *(Many Gifts)*": 125,
+      "A client or colleague *(Corporate Gift)*": 78,
       "Someone else": 41,
       "A team or group *(One or Many)*": 28,
       "Myself (we love this!)": 14
     },
     "feel": {
       "Loved and appreciated": 547,
-      "Surprised and delighted": 378,
+      "Surprised and delighted": 379,
       "Calm and relaxed": 35,
       "Inspired or empowered": 24
     },
     "concern": {
-      "Worrying about allergies or dietary needs": 650,
-      "Not wanting it to feel generic": 283,
+      "Worrying about allergies or dietary needs": 649,
+      "Not wanting it to feel generic": 284,
       "It won't look as good as it does in the picture": 232,
-      "It will taste rubbish": 192,
-      "I care deeply, but worry the gift won\u2019t show it.": 171,
-      "Feeling overwhelmed with options": 81
+      "It will taste rubbish": 195,
+      "I care deeply, but worry the gift won\u2019t show it.": 169,
+      "Feeling overwhelmed with options": 80
     },
     "matters": {},
     "product": {
-      "Food & Drink Collection (Top Seller)": 280,
-      "Letterbox Collection (The perfect gesture)": 202,
+      "Food & Drink Collection (Top Seller)": 279,
+      "Letterbox Collection (The perfect gesture)": 204,
       "Sharing Hampers (For Special Occasions)": 136,
-      "Wicker Hampers (For Milestone Moments)": 115,
-      "Chocolate Collection (Pure Indulgence)": 103,
-      "Pamper Hampers (For \"Me Time\")": 97,
+      "Wicker Hampers (For Milestone Moments)": 110,
+      "Pamper Hampers (For \"Me Time\")": 102,
+      "Chocolate Collection (Pure Indulgence)": 98,
       "Experiences (For Memory Makers)": 36,
-      "Alcohol Gift Sets (For Raising a Toast)": 31
+      "Alcohol Gift Sets (For Raising a Toast)": 35
     },
     "occasion": {
-      "Merry Christmas": 575,
-      "Happy Birthday": 135,
-      "Thank You": 62,
-      "With Love": 57,
+      "Merry Christmas": 599,
+      "Happy Birthday": 129,
+      "Thank You": 61,
+      "With Love": 59,
       "Just For You": 34,
       "Generic Card": 28,
       "Celebration": 23,
       "New Baby / Parents": 12,
-      "For Mum": 7
+      "For Mum": 5
     },
     "dietary": {
-      "Gluten Free": 429,
-      "Vegan": 311,
-      "Dairy Free": 239,
-      "None": 171,
-      "Vegetarian": 95,
-      "Plant Based": 61,
-      "Halal": 27
+      "Gluten Free": 426,
+      "Vegan": 306,
+      "Dairy Free": 236,
+      "None": 177,
+      "Vegetarian": 96,
+      "Plant Based": 63,
+      "Halal": 26
     },
     "months": {
-      "2026-09": 131,
+      "2026-09": 101,
       "2026-10": 150,
       "2026-11": 248,
-      "2026-12": 471
+      "2026-12": 501
     }
   },
   "virgin": {
-    "total": 2413,
+    "total": 2416,
     "fetched": 1000,
     "product": {
-      "P07274": 205,
+      "P07274": 204,
       "P04313": 121,
-      "P04314": 96,
+      "P04314": 97,
       "P04315": 63,
-      "P04316": 62,
+      "P04316": 61,
       "P04649": 57,
       "P10530": 50,
       "P04652": 40,
       "P07273": 36,
       "P04317": 30,
-      "P20449": 23,
+      "P20449": 24,
       "P04653": 22,
       "P06058": 20,
       "P06059": 15,
-      "P20451": 12,
+      "P20451": 13,
       "P20453": 3
     },
     "card": {
-      "No Personalisation": 165,
-      "Merry Christmas": 136,
+      "No Personalisation": 167,
+      "Merry Christmas": 137,
       "Just For You": 63,
-      "With Love": 62,
+      "With Love": 61,
       "Let's Celebrate": 58,
       "Happy Birthday": 42,
       "Mum, Just For You": 20,
@@ -101,14 +101,14 @@ window.EDEN._marketingData = {
     },
     "upsell": {},
     "dietary": {
-      "None": 696,
+      "None": 697,
       "Vegetarian": 37,
       "Gluten Free": 25,
       "Vegan": 18,
       "Dairy Free": 8
     },
     "months": {
-      "2025-02": 14,
+      "2025-02": 11,
       "2025-03": 36,
       "2025-04": 21,
       "2025-05": 31,
@@ -130,7 +130,7 @@ window.EDEN._marketingData = {
       "2026-09": 24,
       "2026-10": 35,
       "2026-11": 88,
-      "2026-12": 82
+      "2026-12": 85
     }
   },
   "corporate": {
@@ -164,23 +164,23 @@ window.EDEN._marketingData = {
     }
   },
   "google_reviews": {
-    "total": 2194,
+    "total": 2223,
     "fetched": 1000,
     "quality": {
-      "avg": 4.81,
+      "avg": 4.82,
       "total": 1000,
-      "five": 851,
-      "four": 125,
+      "five": 854,
+      "four": 122,
       "three": 16,
       "two": 3,
       "one": 5,
       "pct_positive": 97.6
     },
     "impression": {
-      "avg": 4.71,
+      "avg": 4.72,
       "total": 1000,
-      "five": 775,
-      "four": 186,
+      "five": 778,
+      "four": 183,
       "three": 25,
       "two": 7,
       "one": 7,
@@ -189,19 +189,19 @@ window.EDEN._marketingData = {
     "dietary": {},
     "missed_foods": [],
     "months": {
-      "2026-06": 75,
+      "2026-06": 46,
       "2026-07": 68,
       "2026-08": 65,
       "2026-09": 71,
       "2026-10": 83,
       "2026-11": 103,
-      "2026-12": 535
+      "2026-12": 564
     }
   },
   "gbp_reviews": {
     "source": "Google Business Profile via Make \u2192 Google Sheet (All Google Reviews tab)",
     "sheet_url": "https://docs.google.com/spreadsheets/d/1DXKumasfRDY4tGiPAi07pV15eiyAb5R0HezoxpUkhc8/edit?gid=879421801",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "total": 673,
     "avg_rating": 4.82,
     "five_star": 585,
@@ -446,7 +446,7 @@ window.EDEN._marketingData = {
       "2026-03": 79
     },
     "ai_analysis": {
-      "generated": "2026-12-22",
+      "generated": "2026-12-23",
       "summary": "Across 673 Google reviews, EDEN & CO. scores 4.82/5 with 97% positive sentiment. The dominant theme is relief: buyers with vegan and other dietary requirements describe EDEN & CO. as the only brand that solves inclusive gifting without compromise. Recipients use language that goes well beyond product satisfaction \u2014 'felt seen', 'included for once', 'knew exactly what I needed'. Quality exceeds expectations at the price point and presentation arrives gift-ready, converting first-time buyers into loyal repeat customers.",
       "doing_well": [
         "Dietary trust \u2014 134 vegan, 77 gluten-free and 22 dairy-free customers mention specific relief",
@@ -488,6 +488,6 @@ window.EDEN._marketingData = {
       ]
     }
   },
-  "_built": "2026-12-22 16:15 UTC",
+  "_built": "2026-12-23 16:02 UTC",
   "_version": "1.0"
 };
